@@ -1,0 +1,21 @@
+[
+  {"id": 1,"start": 1, "goal": [5, 6]},
+  {"id": 2, "start": 1, "goal": [7, 8]},
+  {"id": 3, "start": 1,  "goal": [9, 10]},
+  {"id": 4, "start": 1,  "goal": [11, 12]},
+  {"id": 5, "start": 1,  "goal": [21, 22]},
+  {"id": 6, "start": 1,  "goal": [23, 24]},
+  {"id": 7, "start": 1,  "goal": [25, 26]},
+  {"id": 8, "start": 1,  "goal": [27, 28]},
+  {"id": 9, "start": 1,  "goal": [29, 30]},
+  {"id": 10, "start": 1,  "goal": [31, 33]},
+  {"id": 11, "start": 1,  "goal": [34, 35]},
+  {"id": 12, "start": 1,  "goal": [39, 40]},
+  {"id": 13, "start": 1,  "goal": [41, 42]},
+  {"id": 14, "start": 1,  "goal": [43, 44]},
+  {"id": 15, "start": 1,  "goal": [45, 46]},
+  {"id": 16, "start": 1,  "goal": [47, 48]},
+  {"id": 17, "start": 1,  "goal": [49, 51]},
+  {"id": 18, "start": 1,  "goal": [52, 53]}
+  
+]
